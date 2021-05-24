@@ -2,6 +2,7 @@
 
 ## SDR Architecture
  SDR : Software Defined Radio
+
  Baseband signal processing unit --> Driver --> RF Front-end device
 
 ## Programming Languages use case in SDR 
